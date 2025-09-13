@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Paprika&display=swap');
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  color: #000;
+  overflow: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.homePagePk {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: fixed;
+  /* Фіксуємо поверх сторінки */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  /* На всю ширину */
+  background: white;
+  /* Щоб перекрити сторінку */
+  z-index: 1000;
+  /* Поверх всіх інших елементів */
+}
+
+.containerPk {
+  max-width: 1230px;
+}
+
+.container {
+  max-width: 350px;
+}
+
+.homeContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px 30px;
+}
+
+.homeText {
+  text-align: center;
+}
+
+.homeText h1 {
+  font-family: Paprika;
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 85px;
+  letter-spacing: 20%;
+  margin-bottom: 50px;
+}
+
+.homeText p {
+  font-family: Manrope;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 49px;
+  letter-spacing: 9%;
+  text-align: center;
+}
+
+.homeImg {
+  margin: 30px 20px;
+}
+
+@media (max-width: 720px) {
+  .homeContent {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 430px) {
+  .homePagePk {
+    display: none;
+  }
+
+  .mainPage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+}
+
+@media (min-width: 431px) {
+  .mainPage {
+    display: none;
+    /* Ховаємо мобільну версію на десктопі */
+  }
+}
+
+/* Mobile */
+
+
+
+
+
+.container {
+  max-width: 350px;
+}
+
+.mainContent {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+
+.mainText {
+  text-align: center;
+  margin-bottom: 160px;
+}
+
+.mainText h1 {
+  font-family: Paprika;
+  font-weight: 400;
+  font-size: 70px;
+  line-height: 99px;
+  letter-spacing: 20%;
+  color: #FAFAFA;
+  margin-bottom: 30px;
+}
+
+.mainText p {
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 34px;
+  letter-spacing: 6%;
+  color: #FAFAFA;
+}
+
+.mainButtons {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+}
+
+.studyBtn {
+  color: #3F3F3F;
+  background: #F3F3F3;
+  width: 216px;
+  height: 76px;
+  border-radius: 20px;
+  padding: 0;
+  margin-bottom: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 34px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+
+  /* Анімація */
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    /* Звичайний розмір */
+  }
+
+  50% {
+    transform: scale(1.05);
+    /* Трохи більша */
+  }
+
+  100% {
+    transform: scale(1);
+    /* Повертається до звичайного */
+  }
+}

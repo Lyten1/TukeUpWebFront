@@ -1,0 +1,285 @@
+.upMenuLearn {
+    margin-top: -80px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+}
+
+.upMenu {
+    margin-top: 20px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    padding: 0 20px;
+}
+
+.backArrowContainer {
+    position: absolute;
+    left: -60px;
+    top: -5px;
+}
+
+.backArrow {
+    width: 50px;
+    height: 50px;
+}
+
+.upMenuText {
+    text-align: center;
+    font-weight: 700;
+    font-size: 30px;
+    letter-spacing: 0.6px;
+    margin: 0 auto;
+}
+
+.upMenu h2 {
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 41px;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 30px;
+    line-height: 41px;
+}
+
+.subText {
+    font-weight: 500;
+    font-size: 22px;
+    text-align: center;
+    font-family: Manrope;
+    line-height: 30.05px;
+}
+
+.subjectItem {
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.subjectItem a {
+    color: #FAFAFA;
+}
+
+.subject {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 70px;
+    font-weight: 600;
+    font-size: 30px;
+    font-family: Manrope;
+    line-height: 100%;
+    letter-spacing: 6%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    text-decoration-skip-ink: auto;
+}
+
+.learnItems {
+    text-align: center;
+    font-weight: 500;
+    font-size: 25px;
+    padding-bottom: 70px;
+    margin-top: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.arrowDown {
+    width: 120px;
+    height: 100px;
+    animation: bounce 1.5s infinite;
+    transform: rotate(270deg);
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(270deg);
+    }
+
+    50% {
+        transform: translateY(10px) rotate(270deg);
+    }
+}
+
+.studyReq {
+    height: 70px;
+    width: 270px;
+    display: block;
+    margin: 20px auto;
+    background: #ff4c4c;
+    color: #fff;
+    font-size: 30px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background .3s ease-in-out;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 35px;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+.studyReq:hover {
+    background: #e03d3d;
+}
+
+.mainForma {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: auto;
+    padding-top: 70px;
+}
+
+.mainForma,
+.typeClass,
+.formStudy,
+.formPrice,
+label {
+    gap: 25px;
+}
+
+.typeClass {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.subtitleForma {
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 35.52px;
+    letter-spacing: 0.6px;
+    text-align: center;
+}
+
+.typeItems {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.typeItem {
+    width: 180px;
+    height: 42px;
+    border-radius: 11px;
+    background: #D9D9D9;
+    color: #3B3B3B;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 40.98px;
+    text-align: center;
+}
+
+.smallItem {
+    width: 42px;
+    height: 42px;
+}
+
+.bigItem {
+    width: 230px;
+    height: 42px;
+}
+
+.formStudy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.formStudy h3 {
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 35.52px;
+    letter-spacing: 0.6px;
+    text-align: center;
+}
+
+.formPrice {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.formPrice h3 {
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 35.52px;
+    letter-spacing: 0.6px;
+}
+
+/* New Combined Classes */
+.progContent,
+.mathContent,
+.learnContent,
+.physicContent {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    height: 100vh;
+    width: 100%;
+}
+
+.backArrowContainerMath {
+    position: absolute;
+    left: -5px;
+    top: -1px;
+    z-index: 100;
+}
+
+.backArrowMath {
+    left: -60px;
+    top: -5px;
+}
+
+.backArrowContainerPhysic {
+    position: absolute;
+    left: -90px;
+    top: -1px;
+    z-index: 100;
+}
+
+.backArrowPhysic {
+    left: -60px;
+    top: -5px;
+}
+
+.mainPage {
+    padding: 20px;
+}
+
+.container {
+    max-width: 350px;
+}
+
+.subjectContainer {
+    margin-top: 20px;
+}
+
+.subjectList {
+    list-style: none;
+    padding: 0;
+}

@@ -1,0 +1,83 @@
+.mainPage {
+    font-family: 'Manrope', sans-serif;
+}
+
+.containerLog {
+    background-color: #D7D7D7;
+    width: 380px;
+    height: 350px;
+    border-radius: 30px;
+    padding: 28px 21px 21px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mainContent {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+.contLabel {
+    /* margin-bottom: 15px; */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.containerButton {
+    font-weight: 800;
+    background-color: #FF9B37;
+    height: 53px;
+    width: 160px;
+    border-radius: 10px;
+    /* letter-spacing: 0.05em; */
+}
+
+.contBut {
+    padding-top: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 23px;
+    color: #3B3B3B;
+    /* font-weight: 700; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.textH {
+    font-size: 35px;
+    letter-spacing: 0.08em;
+    font-weight: 500;
+}
+
+label {
+    width: 70%;
+    font-size: 27px;
+    font-weight: 600;
+    color: #3B3B3B;
+    padding-bottom: 10px;
+    letter-spacing: 0.08em;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input {
+    width: 300px;
+    height: 55px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: white;
+    color: #3B3B3B;
+    font-size: 20px;
+    font-weight: 550;
+}
